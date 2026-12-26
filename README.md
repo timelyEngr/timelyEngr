@@ -18,4 +18,4 @@ For this team prototype, I designed the handles in Onshape, selected and soldere
 
 ### [Digital logic circuits](https://github.com/timelyEngr/digital-logic-circuits)
 
-I built a half adder on a breadboard and tested four 74LS logic gates. All 24 [recorded outputs](https://github.com/timelyEngr/digital-logic-circuits/blob/main/data/measurements.csv) matched the expected truth tables.
+I worked through the [half-subtractor logic](https://github.com/timelyEngr/digital-logic-circuits#half-subtractor) for all four input pairs, built a half adder on a breadboard, and tested four 74LS gates. All 24 [recorded outputs](https://github.com/timelyEngr/digital-logic-circuits/blob/main/data/measurements.csv) matched the expected truth tables.
